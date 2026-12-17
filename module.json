@@ -1,0 +1,78 @@
+{
+  "id": "fforage-dandd5e",
+  "title": "FForage D&D5e",
+  "version": "1.0.0",
+  "url": "https://github.com/TogaParty/fforage-dandd5e",
+  "manifest": "manifest": "https://raw.githubusercontent.com/TogaParty/fforage-dandd5e/main/module.json",
+  "download": "https://github.com/TogaParty/fforage-dandd5e/releases/download/v1.0.0/fforage-dandd5e-v1.0.0.zip",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13.351",
+    "maximum": "13.351"
+  },
+  "authors": [
+    {
+      "name": "DWood",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "canUpload": true
+  },
+  "relationships": {
+  "systems": [
+    {
+      "id": "dnd5e",
+      "type": "system",
+      "compatibility": {
+        "minimum": "5.5.3"
+      }
+    }
+  ]
+},
+  "packs": [
+    {
+      "name": "fforaging-items",
+      "label": "FForage Items",
+      "path": "packs/fforaging-items",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "fforaging-rolltables",
+      "label": "FForage Rolltables",
+      "path": "packs/fforaging-rolltables",
+      "type": "RollTable",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "fforaging-macros",
+      "label": "FForage Macros",
+      "path": "packs/fforaging-macros",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "fforaging-journals",
+      "label": "FForage Journals",
+      "path": "packs/fforaging-journals",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "description": "FForage is a foraging resource module for FoundryVTT and the Dungeons & Dragons Fifth Edition game system. It provides biome- and season-based foraging rolltables, harvestable items, reference journals, and supporting macros."
+}
