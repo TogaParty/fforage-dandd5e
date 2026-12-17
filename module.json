@@ -24,7 +24,7 @@
         "id": "dnd5e",
         "type": "system",
         "compatibility": {
-          "minimum": "5.5.3"
+          "minimum": "5.3.3"
         }
       }
     ]
